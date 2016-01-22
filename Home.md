@@ -16,6 +16,7 @@ Scenario based description of each provided services and API documentation
   * Decorative Task Organization
 * Identity (ontological) Modeling
 * Modular Test Supplemental
+* Pluggable Modular Web Server
 * Other Utilites
   * Online Computation
   * Filesystem scanning
